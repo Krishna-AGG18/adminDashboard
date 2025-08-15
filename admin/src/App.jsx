@@ -7,9 +7,9 @@ function App() {
   const [count, setCount] = useState(0)
 
   return (
-    <>
-    <h1>hello</h1>
-    </>
+    <div className='app flex relative h-dvh w-dvw'>
+      <h1>hello</h1>
+    </div>
   )
 }
 
